@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Generated database files
+*.db
+*.sqlite
+
+# Generated processed datasets
+data/processed/*.csv

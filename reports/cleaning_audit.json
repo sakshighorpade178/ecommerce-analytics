@@ -1,0 +1,22 @@
+{
+  "source_file": "online-retail-ii.xlsx",
+  "source_sheets": {
+    "Year 2009-2010": 525461,
+    "Year 2010-2011": 541910
+  },
+  "source_row_count": 1067371,
+  "cross_sheet_exact_rows_removed": 22523,
+  "within_sheet_duplicate_rows_removed": 0,
+  "rows_written": 1044848,
+  "missing_customer_id_rows_retained": 235287,
+  "missing_description_rows_retained": 4275,
+  "negative_quantity_rows_retained": 22557,
+  "zero_or_negative_price_rows_retained": 6029,
+  "cancellation_rows_flagged": 19165,
+  "cleaning_rules": [
+    "Remove exact full-row copies from the second sheet only when the same row appears in the first sheet.",
+    "Retain repeated rows within a sheet for investigation rather than silently deleting them.",
+    "Retain missing customer IDs and descriptions; downstream analysis can handle them by question.",
+    "Retain negative quantities and non-positive prices; flag cancellations and preserve signed line sales."
+  ]
+}

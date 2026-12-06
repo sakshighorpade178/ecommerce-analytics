@@ -1,0 +1,13 @@
+{
+  "sales_gbp_excluding_cancellation_invoices": 20375065.78,
+  "completed_orders": 45336,
+  "cancellation_invoices": 8292,
+  "identified_customers": 5881,
+  "repeat_customers": 4255,
+  "repeat_customer_rate_pct": 72.4,
+  "negative_quantity_non_cancellation_rows": 3393,
+  "nonpositive_price_non_cancellation_rows": 6029,
+  "mean_days_to_second_order": 97.5,
+  "median_days_to_second_order": 56.0,
+  "customers_with_second_order": 4255
+}
